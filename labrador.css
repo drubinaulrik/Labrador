@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: whitesmoke;
+}
+
+.kartya{
+    width: 300px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    text-align: center;
+    padding: 24px 20px;
+}
+
+.cim{
+    margin: 0 0 16px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.ar{
+    margin-bottom: 20px;
+}
+
+.osszeg{
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.idotartam{
+    font-size: 18px;
+    color: #555;
+}
+
+.tulajdonsagok {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px;
+}
+
+.tulajdonsagok li {
+    margin: 6px 0;
+    color: black;
+    font-weight: 500;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px 0;
+    background: #111;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #000;
+}
+
+.fejlec {
+    background-color: #ebe9e9;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 30px;
+}
+
+.fejlec h2{
+    color: #333;
+    font-size: 24px;
+    margin: 0;
+    font-weight: normal;
+}
